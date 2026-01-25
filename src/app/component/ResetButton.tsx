@@ -71,7 +71,7 @@ export default function ResetButton({ orderCount, onReset }: ResetButtonProps) {
               Apakah Anda yakin ingin memulai pencatatan baru?
             </DialogDescription>
           </DialogHeader>
-          <DialogFooter className="gap-2 sm:gap-0">
+          <DialogFooter className="gap-2">
             <DialogClose asChild>
               <button className="flex-1 sm:flex-none bg-gray-200 text-gray-700 px-4 py-2 rounded-lg font-medium hover:bg-gray-300 transition-colors">
                 Batal
@@ -100,7 +100,7 @@ export default function ResetButton({ orderCount, onReset }: ResetButtonProps) {
               Tindakan ini <strong>TIDAK DAPAT DIBATALKAN</strong>.
             </DialogDescription>
           </DialogHeader>
-          <DialogFooter className="gap-2 sm:gap-0">
+          <DialogFooter className="gap-2">
             <button 
               onClick={handleCancel}
               className="flex-1 sm:flex-none bg-gray-200 text-gray-700 px-4 py-2 rounded-lg font-medium hover:bg-gray-300 transition-colors"
