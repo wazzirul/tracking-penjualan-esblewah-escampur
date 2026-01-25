@@ -10,7 +10,7 @@ import {
   DialogClose,
   DialogFooter,
 } from '@/components/ui/dialog';
-import { COLORS } from '../lib/constants';
+
 
 interface ResetButtonProps {
   orderCount: number;
