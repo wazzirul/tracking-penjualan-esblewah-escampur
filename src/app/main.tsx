@@ -1,6 +1,6 @@
 'use client';
 import React, { useState, useEffect } from 'react';
-import Image from 'next/image';
+
 import Header from './component/header';
 import ProductCard from './component/ProductCard';
 import OrderCard from './component/OrderCard';
@@ -10,16 +10,7 @@ import ResetButton from './component/ResetButton';
 import EsBlewah from '@/assets/es-blewah.jpg';
 import EsCampur from '@/assets/es-campur.webp';
 
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogHeader,
-  DialogTitle,
-  DialogTrigger,
-  DialogClose,
-  DialogFooter,
-} from '@/components/ui/dialog';
+
 
 import {
   OrderItem,
@@ -29,7 +20,7 @@ import {
   calculateTotalRevenue,
 } from './hooks/useOrderManagement';
 
-import { PRODUCT_PRICES, PRODUCT_COLORS, COLORS } from './lib/constants';
+import { PRODUCT_PRICES, PRODUCT_COLORS } from './lib/constants';
 
 export default function Main() {
   const [isEditMode, setIsEditMode] = useState(false);
